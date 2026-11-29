@@ -104,6 +104,7 @@
 
 - [same.energy](https://same.energy/): Visual search engine by keyword or picture (a bit like Pinterest)
 - [Pinterest](https://www.pinterest.fr/): Good source of inspiration
+- [Open Web Arcade](https://openwebarcade.com/engine/three-js): Free directory of open-source Three.js games that run in the browser, each with its licence and source link
 
 ## Shaders
 
