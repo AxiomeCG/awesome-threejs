@@ -181,6 +181,7 @@
   can be used to learn (no commercial usage)
 - [img2threejs](https://github.com/hoainho/img2threejs): Rebuild the object in a reference image as a code-only, procedural, quality-gated Three.js model. Pure-Python stdlib tooling emits diffable TypeScript, no downloaded meshes. by [@hoainho](https://github.com/hoainho)
 - [Spline](https://spline.design/): A promising tool for 3D modeling, collaboratively.
+- [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad): Open-source browser-native multi-story 2D/3D architectural floor plan CAD studio with stacked Three.js cutaways, eye-level WASD walkthroughs, AutoCAD DXF import/export, and watertight 3D .OBJ export.
 
 ## Materials
 
