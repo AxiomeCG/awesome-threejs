@@ -288,6 +288,10 @@
 
 # Demonstrations
 
+## Interactive Websites
+
+- [Canvas64](https://canvas64.com/): An interactive 64-cell profile wall above a Three.js night city, with optional onchain buyouts on Base, by [@canvas64](https://github.com/canvas64).
+
 ## Water
 
 - [fft-ocean](https://github.com/jbouny/fft-ocean) Fast Fourier Transform ocean rendering for Three.js
