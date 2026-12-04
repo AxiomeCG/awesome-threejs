@@ -190,6 +190,7 @@
 
 - [HDRI-to-CubeMap](https://matheowis.github.io/HDRI-to-CubeMap/): A tool to convert your HDRI file into a Cube map that
   can be load as a CubeTexture in ThreeJS. by [@matheowis](https://github.com/matheowis)
+  - [360 Panorama Viewer](https://github.com/hanshan0228/360-panorama-viewer): WebGL panorama inspector and AI skybox studio — equirectangular viewer, cubemap slicer and HDRI viewer built with Three.js. by [@hanshan0228](https://github.com/hanshan0228)
 
 ## Shaders
 ### Online tools
