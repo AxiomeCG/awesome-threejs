@@ -137,6 +137,7 @@
   and Roughness Maps.
 - [Arroway Textures](https://www.arroway-textures.ch/): Digital textures for 3D rendering and real-time use.
 - [ambientCG](https://ambientcg.com/): - CC0 textures for Physically Based Rendering
+- [StudioLume](https://github.com/khanglvm/studiolume): Open-source PyTorch studio HDRI dome synthesizer, MIT starter 1K `.hdr` pack, Three.js / React Three Fiber helpers, and live WebGL2 material previewer.
 
 ## GLSL Shaders
 ### Main
