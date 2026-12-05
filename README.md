@@ -171,6 +171,7 @@
 - [Polygonjs](https://polygonjs.com): Node-based WebGL design tool, used for procedural geometry, particles, materials
   and animation.
 - [Three-Blender](https://github.com/ppmpreetham/three-blender): Blender based tool, to convert your Blender files directly to threeJS.
+- [ThreeNative Studio](https://threenative.com/studio/): Chat with an AI agent to build a 3D ThreeJS game, with a live playable preview and export of the TypeScript source. Built on the MIT-licensed [ThreeNative engine](https://github.com/ThreeNativeHQ/threenative-engine) by [@ThreeNativeHQ](https://github.com/ThreeNativeHQ)
 
 ## 3D modeling
 
