@@ -293,6 +293,7 @@
 - [fft-ocean](https://github.com/jbouny/fft-ocean) Fast Fourier Transform ocean rendering for Three.js
 - [skunami.js](https://github.com/skeelogy/skunami.js/) Marvellous project with realistic water interaction
 - [Shallow water](https://vuoriov4.github.io/webgl-water-demo/) Demo project that shows water ripple effect
+- [Monet 100](https://100yearsmonet.com/) Gallery where you walk on reflective water through Monet's paintings, with baked lighting from a Blender Python pipeline ([source](https://github.com/Egaliy/monet-100)) by [Egor Galiy](https://egor.digital)
 
 ## Collision detection
 
