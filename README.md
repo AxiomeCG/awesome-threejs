@@ -232,6 +232,10 @@
 
 - [PortalGL](https://github.com/joyco-studio/portalgl): Draws your ThreeJS scenes exactly where your HTML elements are and keeps them aligned as the page scrolls, with one shared renderer for the whole page. WebGPU with a WebGL2 fallback; you keep your own renderer, scenes and loop. By [@joyco-studio](https://github.com/joyco-studio)
 
+## Text
+
+- [Lettra](https://github.com/joyco-studio/lettra): Sharp, kerned MSDF text in ThreeJS scenes for `WebGPURenderer` and TSL, with custom node materials and animated effects. By [@joyco-studio](https://github.com/joyco-studio)
+
 
 ## Related Frameworks
 
