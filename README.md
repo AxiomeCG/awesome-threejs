@@ -228,6 +228,10 @@
 - [camera-controls](https://github.com/yomotsu/camera-controls) by [@yomotsu](https://github.com/yomotsu/): A well-rounded camera controller for ThreeJS with damping, boundaries, and smooth transitions between viewpoints — more full-featured than the built-in OrbitControls.
 - [three-pivot-controls](https://github.com/bbdaii/three-pivot-controls) by [@bbdaii](https://github.com/bbdaii): A gizmo-style pivot control for vanilla ThreeJS — drag to translate, rotate, and scale objects with mouse and touch, inspired by drei's PivotControls but framework-free.
 
+## DOM & Scroll Sync
+
+- [PortalGL](https://github.com/joyco-studio/portalgl): Draws your ThreeJS scenes exactly where your HTML elements are and keeps them aligned as the page scrolls, with one shared renderer for the whole page. WebGPU with a WebGL2 fallback; you keep your own renderer, scenes and loop. By [@joyco-studio](https://github.com/joyco-studio)
+
 
 ## Related Frameworks
 
