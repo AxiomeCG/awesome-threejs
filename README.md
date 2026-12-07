@@ -288,6 +288,10 @@
 
 # Demonstrations
 
+## Video Synthesis
+
+- [ImWeb](https://github.com/imweb-project/ImWeb): Real-time video synthesis instrument in the browser, in the line of Image/ine (STEIM). Cameras, movies, 3D scenes and generated sources run through a three.js ping-pong render-target chain of shader effects, with feedback, a live GLSL editor and MIDI/LFO control of every parameter. Free, no install, [live demo](https://imweb.image-ine.org). by [@Haraldurk](https://github.com/Haraldurk)
+
 ## Water
 
 - [fft-ocean](https://github.com/jbouny/fft-ocean) Fast Fourier Transform ocean rendering for Three.js
