@@ -165,6 +165,7 @@
 
 - [GLTF Report](https://gltf.report): Web app to diagnose, optimize your gltf files. Nice inspector that even support BASIS/KTX2 textures. by [@donmccurdy](https://github.com/donmccurdy)
 - [gltf-transform](https://gltf-transform.dev/): CLI to run on your GLTF file for a lot of different optimizations (welding, pruning, draco compression...). It also enables the conversion of textures into [KTX2](https://github.com/KhronosGroup/KTX-Software) for optimizing textures on the GPU by [@donmccurdy](https://github.com/donmccurdy) 
+- [Motion3D GLB Viewer & Compressor](https://motion3d.dev/tools/glb-viewer-and-compressor/): Browser-local GLB 2.0 viewer, mobile 60fps triangle/draw-call auditor (A–D), and WebP/JPEG texture compressor with zero server uploads. by [@maomyu](https://github.com/maomyu)
 
 ## Scene Creation
 
