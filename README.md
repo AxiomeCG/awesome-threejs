@@ -130,6 +130,7 @@
 
 - [Poliigon](https://www.poliigon.com/): Assets for 3D artists (Textures, Models, HDRI)
 - [Poly Haven](https://polyhaven.com/): Public CC0 3D Asset Library (Textures, Models, HDRI)
+- [Mint Free 3D Models](https://mint.gg/free-3d-models): 8,500+ free CC0 GLB 3D models with measured triangle counts, file sizes, Three.js test files, and direct downloads (no account required)
 
 ## Textures
 
