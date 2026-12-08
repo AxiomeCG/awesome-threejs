@@ -163,6 +163,7 @@
 
 ## Debug/Optimization
 
+- [Almighty 3D File Tools](https://almighty.you/mixamo-to-glb): Browser-local Mixamo FBX-to-GLB animation merger, Draco GLB compressor, and FBX/OBJ/GLB converter with zero server uploads.
 - [GLTF Report](https://gltf.report): Web app to diagnose, optimize your gltf files. Nice inspector that even support BASIS/KTX2 textures. by [@donmccurdy](https://github.com/donmccurdy)
 - [gltf-transform](https://gltf-transform.dev/): CLI to run on your GLTF file for a lot of different optimizations (welding, pruning, draco compression...). It also enables the conversion of textures into [KTX2](https://github.com/KhronosGroup/KTX-Software) for optimizing textures on the GPU by [@donmccurdy](https://github.com/donmccurdy) 
 
