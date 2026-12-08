@@ -86,6 +86,7 @@
 
 - [Real-time rendering of water caustics](https://medium.com/@martinRenou/real-time-rendering-of-water-caustics-59cda1d74aa) Clever approach to caustics rendering
 - [Realtime fluid simulation](https://shahriyarshahrabi.medium.com/gentle-introduction-to-fluid-simulation-for-programmers-and-technical-artists-7c0045c40bac) Awesome article for the ones that want to create truly realistic water
+- [FFT ocean simulation in Three.js](https://gettidewater.com/guides/fft-ocean-simulation.html): Compare swell and chop in a runnable FFT ocean and sample the water height under a float. By [@Vheissu](https://github.com/Vheissu).
 
 ## Generative Art
 
