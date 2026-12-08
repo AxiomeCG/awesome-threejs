@@ -165,7 +165,8 @@
 
 - [GLTF Report](https://gltf.report): Web app to diagnose, optimize your gltf files. Nice inspector that even support BASIS/KTX2 textures. by [@donmccurdy](https://github.com/donmccurdy)
 - [gltf-transform](https://gltf-transform.dev/): CLI to run on your GLTF file for a lot of different optimizations (welding, pruning, draco compression...). It also enables the conversion of textures into [KTX2](https://github.com/KhronosGroup/KTX-Software) for optimizing textures on the GPU by [@donmccurdy](https://github.com/donmccurdy) 
-
+- [Tonka3D Tools](https://www.tonka3d.com.br/en/tools/): Free browser-based tools for 3D model viewing, analysis, conversion, mesh repair, heightmap generation and optimization. Local processing, no account required. by [@rbanzato](https://github.com/rbanzato)
+  
 ## Scene Creation
 
 - [Polygonjs](https://polygonjs.com): Node-based WebGL design tool, used for procedural geometry, particles, materials
