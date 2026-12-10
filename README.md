@@ -299,6 +299,10 @@
 - [Axis-Aligned Bounding Boxes](https://github.com/mozdevs/gamedev-js-3d-aabb) AABB based collision detection
 - [Raycast based Collision detection](http://stemkoski.github.io/Three.js/Collision-Detection.html)
 
+## Voxel
+
+- [Metacube](https://github.com/metacube-games/metacube.games) Open-source 16.7M-block multiplayer 3D voxel browser MMO built with Three.js (React Three Fiber) and a C++20/WebAssembly chunked greedy mesher ([play live](https://play.metacube.games))
+
 # Community
 
 ## Core
