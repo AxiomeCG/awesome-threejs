@@ -168,6 +168,7 @@
 
 ## Scene Creation
 
+- [OpenWorld](https://github.com/chaos-xxl/protocol-chaos): Grows a small procedural diorama from a person's ongoing matters, with no models or textures, packed into one offline page. [Live worlds](https://chaos-xxl.github.io/protocol-chaos/).
 - [Polygonjs](https://polygonjs.com): Node-based WebGL design tool, used for procedural geometry, particles, materials
   and animation.
 - [Three-Blender](https://github.com/ppmpreetham/three-blender): Blender based tool, to convert your Blender files directly to threeJS.
