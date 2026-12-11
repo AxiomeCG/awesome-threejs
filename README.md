@@ -185,6 +185,7 @@
 ## Materials
 
 - [Adobe Substance3D Suite](https://www.adobe.com/fr/products/substance3d/3d-augmented-reality.html)
+- [Normal Map Generator](https://normalmapgenerator.cc/): Free browser-based PBR texture maker with live 3D preview to generate OpenGL/DirectX normal, height, roughness, and ambient occlusion maps locally.
 
 ## Cube Texture
 
