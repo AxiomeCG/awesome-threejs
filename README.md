@@ -103,6 +103,7 @@
 ## Common
 
 - [same.energy](https://same.energy/): Visual search engine by keyword or picture (a bit like Pinterest)
+- [DIVE into islam.museum](https://dive.islam.museum): Free immersive 3D museum experience in the browser — explore a digital museum of Islamic history as a navigable world, in seven languages. Open source: https://github.com/amado2k5/islam-museum
 - [Pinterest](https://www.pinterest.fr/): Good source of inspiration
 
 ## Shaders
