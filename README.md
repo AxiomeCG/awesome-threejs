@@ -86,6 +86,7 @@
 
 - [Real-time rendering of water caustics](https://medium.com/@martinRenou/real-time-rendering-of-water-caustics-59cda1d74aa) Clever approach to caustics rendering
 - [Realtime fluid simulation](https://shahriyarshahrabi.medium.com/gentle-introduction-to-fluid-simulation-for-programmers-and-technical-artists-7c0045c40bac) Awesome article for the ones that want to create truly realistic water
+- [Rain on a car window, in a fragment shader](https://backbymorning.com/essays/rain-on-a-car-window-in-a-fragment-shader/): Refract a single street render through sliding droplets and simulate a wiper pass in Three.js by [Back by Morning](https://github.com/moisesaguiarjunior)
 
 ## Generative Art
 
