@@ -299,6 +299,10 @@
 - [Axis-Aligned Bounding Boxes](https://github.com/mozdevs/gamedev-js-3d-aabb) AABB based collision detection
 - [Raycast based Collision detection](http://stemkoski.github.io/Three.js/Collision-Detection.html)
 
+## Worlds & Environments
+
+- [Somewhere, For You](https://github.com/xIBBAx/somewhere-for-you): Open-source 3D browser world with a 9-weather sky shader, analytic two-bone IK, worker-streamed LOD terrain, and floating-origin space flight ([live demo](https://somewhere.ibrahimsultan.com/)) by [@xIBBAx](https://github.com/xIBBAx)
+
 # Community
 
 ## Core
