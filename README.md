@@ -171,6 +171,7 @@
 - [Polygonjs](https://polygonjs.com): Node-based WebGL design tool, used for procedural geometry, particles, materials
   and animation.
 - [Three-Blender](https://github.com/ppmpreetham/three-blender): Blender based tool, to convert your Blender files directly to threeJS.
+- [claymation](https://github.com/fournarin/claymation): Stop-motion clay look for three.js scenes, built from SDF shapes with a clay material and tilt-shift lens. Plays in the browser or renders to PNG/MP4/GIF. By [@fournarin](https://github.com/fournarin).
 
 ## 3D modeling
 
