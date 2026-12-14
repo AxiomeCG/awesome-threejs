@@ -299,6 +299,10 @@
 - [Axis-Aligned Bounding Boxes](https://github.com/mozdevs/gamedev-js-3d-aabb) AABB based collision detection
 - [Raycast based Collision detection](http://stemkoski.github.io/Three.js/Collision-Detection.html)
 
+## Comic readers
+
+- [webtoon-reader](https://github.com/pwntechx/webtoon-reader): MIT webtoon/manhwa reader built on an orthographic camera, with zoom, pinch and a cinematic panel-by-panel auto-read. Renders only while moving and releases far-away page textures, so it runs on old phones. by [@pwntechx](https://github.com/pwntechx)
+
 # Community
 
 ## Core
