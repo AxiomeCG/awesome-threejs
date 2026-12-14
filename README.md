@@ -229,6 +229,11 @@
 - [three-pivot-controls](https://github.com/bbdaii/three-pivot-controls) by [@bbdaii](https://github.com/bbdaii): A gizmo-style pivot control for vanilla ThreeJS — drag to translate, rotate, and scale objects with mouse and touch, inspired by drei's PivotControls but framework-free.
 
 
+## Math
+
+- [chasles](https://github.com/FelipeBeltranING/chasles) by [@FelipeBeltranING](https://github.com/FelipeBeltranING): 3D projective geometric algebra (PGA) for the web. Moves objects and instanced meshes with 8-float motors instead of 4×4 matrices, and blends bones without the candy-wrapper pinch of matrix skinning.
+
+
 ## Related Frameworks
 
 ### React
