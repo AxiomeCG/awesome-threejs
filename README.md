@@ -165,6 +165,7 @@
 
 - [GLTF Report](https://gltf.report): Web app to diagnose, optimize your gltf files. Nice inspector that even support BASIS/KTX2 textures. by [@donmccurdy](https://github.com/donmccurdy)
 - [gltf-transform](https://gltf-transform.dev/): CLI to run on your GLTF file for a lot of different optimizations (welding, pruning, draco compression...). It also enables the conversion of textures into [KTX2](https://github.com/KhronosGroup/KTX-Software) for optimizing textures on the GPU by [@donmccurdy](https://github.com/donmccurdy) 
+- [SliceDock](https://slicedock.com/3mf-viewer/): Client-side Three.js and WebAssembly (`manifold-3d`) viewer for inspecting multi-part 3MF, GLB, OBJ, and STL meshes, checking non-manifold edges, and converting to binary STL locally. by [@limsoo0923-lab](https://github.com/limsoo0923-lab)
 
 ## Scene Creation
 
