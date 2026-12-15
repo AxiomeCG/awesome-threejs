@@ -299,6 +299,10 @@
 - [Axis-Aligned Bounding Boxes](https://github.com/mozdevs/gamedev-js-3d-aabb) AABB based collision detection
 - [Raycast based Collision detection](http://stemkoski.github.io/Three.js/Collision-Detection.html)
 
+## Puzzles & Learning
+
+- [Pure Cube](https://rubik33.xyz/en/): Interactive 3D Rubik's Cube guide, solver, and CFOP trainer built with Three.js by [@edwardhayes168](https://github.com/edwardhayes168)
+
 # Community
 
 ## Core
