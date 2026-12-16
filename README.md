@@ -109,6 +109,10 @@
 
 - [ShaderToy](https://www.shadertoy.com/): Prepare to be blown away by this shader sharing platform.
 
+## Sites
+
+- [egor.digital](https://egor.digital/): Portfolio whose first screen is a 3D portrait you can drag to turn, rendered in a web worker via OffscreenCanvas with a fresnel rim light, by [@Egaliy](https://github.com/Egaliy)
+
 # Videos
 
 ## Shaders
