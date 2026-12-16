@@ -176,6 +176,7 @@
 
 - [Blender](https://www.blender.org/): Free and powerful to create your own 3D assets. A lot of export file extensions
   are available.
+- [CADground](https://github.com/flatlogic/cadground): Open-source Three.js workspace for inspecting real-world scans, measuring geometry and reconstructing editable CAD with AI agents by [@flatlogic](https://github.com/flatlogic).
 - [Houdini](https://www.sidefx.com/products/houdini/): To create procedural 3D assets. The free licence "Houdini
   Apprentice"
   can be used to learn (no commercial usage)
