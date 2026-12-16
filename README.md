@@ -121,6 +121,7 @@
 ## Miscellaneous
 
 - [Three.js Resources](https://threejsresources.com/): Contains a bunch of curated resources (tools, tutorials, libraries, and techniques...) related to Three.js
+- [Swiatlocien](https://github.com/kamil-czurak/swiatlocien): Free 3D lighting reference for artists - head, skull and sphere with key, bounce and rim light, value study (notan) and planes of the head, by [@kamil-czurak](https://github.com/kamil-czurak)
 
 ## Matcaps
 
