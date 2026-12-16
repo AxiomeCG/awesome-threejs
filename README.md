@@ -182,6 +182,10 @@
 - [img2threejs](https://github.com/hoainho/img2threejs): Rebuild the object in a reference image as a code-only, procedural, quality-gated Three.js model. Pure-Python stdlib tooling emits diffable TypeScript, no downloaded meshes. by [@hoainho](https://github.com/hoainho)
 - [Spline](https://spline.design/): A promising tool for 3D modeling, collaboratively.
 
+## 3D asset sharing
+
+- [Voxel3D Free 3D Hosting](https://voxel3d.app/en/account?panel=hosting): Share a self-contained GLB with an interactive browser preview and an original-file download for collaborators. by [@hsduren](https://github.com/hsduren)
+
 ## Materials
 
 - [Adobe Substance3D Suite](https://www.adobe.com/fr/products/substance3d/3d-augmented-reality.html)
