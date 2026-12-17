@@ -82,6 +82,8 @@
 - [TutorialSearch](https://tutorialsearch.io/?q=threejs) - Free cross-platform search engine indexing 50,000+ tutorials from Udemy, Skillshare, Pluralsight, and other major learning platforms across 45+ categories.
   to understand shader projection, view and model matrices (visually impactful)
 
+- [Stopping Mobile Thermal Throttling in Three.js With DPR Clamping and GLB Packing](https://www.gurdharam.com/blog/threejs-mobile-dpr-optimization): Practical notes on DPR clamping, IntersectionObserver pausing, and mobile WebGL frame budgets by [@kinverylong-ai](https://github.com/kinverylong-ai)
+
 ## Water
 
 - [Real-time rendering of water caustics](https://medium.com/@martinRenou/real-time-rendering-of-water-caustics-59cda1d74aa) Clever approach to caustics rendering
