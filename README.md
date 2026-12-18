@@ -216,6 +216,10 @@
 
 - [vercel](https://vercel.com/): Easy tool to host your projects, and free for a personal/hobbyist type of projects.
 
+## Client Review
+
+- [clickandsay-threejs-example](https://github.com/beriki770-ship-it/clickandsay-threejs-example): Client feedback pins that stay on a named part of a Three.js scene, save the camera pose and restore it with "Show me"; one adapter script and `FXScene.attach()`. The widget is the commercial ClickAndSay service, the example is MIT. by [@beriki770-ship-it](https://github.com/beriki770-ship-it)
+
 # Libraries
 ## GLSL/HLSL Shaders
 - [lygia](https://github.com/patriciogonzalezvivo/lygia):  a granular and multi-language shader library designed for performance and flexibility by [@patriciogv](https://twitter.com/patriciogv). A cross platform library that will help you iterate on your shaders very easily. Going deep in the code of a specific functionality can also help you learn GLSL/HLSL.
