@@ -299,6 +299,10 @@
 - [Axis-Aligned Bounding Boxes](https://github.com/mozdevs/gamedev-js-3d-aabb) AABB based collision detection
 - [Raycast based Collision detection](http://stemkoski.github.io/Three.js/Collision-Detection.html)
 
+## Interactive puzzles
+
+- [LO2 Puzzle Lab](https://github.com/yinyang1021-hue/lo2-puzzle-lab): Interactive exact-cover visualizer using Three.js InstancedMesh by [@yinyang1021-hue](https://github.com/yinyang1021-hue)
+
 # Community
 
 ## Core
