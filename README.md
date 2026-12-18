@@ -285,6 +285,7 @@
 
 - [ossos](https://github.com/sketchpunklabs/ossos) A complete character skinning & animation library for the web
 - [mannequin.js](https://boytchev.github.io/mannequin.js/) Library for procedural character generation. Armature included
+- [rocketbox-threejs](https://github.com/ch-bas/rocketbox-threejs): 115 rigged Rocketbox avatars as optimised glTF for three.js, with a small loader by [@ch-bas](https://github.com/ch-bas)
 
 # Demonstrations
 
