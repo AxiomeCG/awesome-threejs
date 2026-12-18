@@ -222,6 +222,7 @@
 
 ## Animation
 - [gsap](https://greensock.com/gsap/): A mastodon for animations in CSS and for three.js too, backed up by awesome plugins like ScrollTrigger, Flip,... and mostly framework agnostic.
+- [gemini-live-lipsync](https://github.com/abubokkor-cse/gemini-live-lipsync) by [@abubokkor-cse](https://github.com/abubokkor-cse): Zero-dependency client-side Web Audio library bridging Gemini Live 24 kHz audio directly to real-time ARKit/Oculus morph target lip-sync for Three.js, Ready Player Me, and VRM avatars.
 
 ## Controls
 
