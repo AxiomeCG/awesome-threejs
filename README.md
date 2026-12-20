@@ -299,6 +299,10 @@
 - [Axis-Aligned Bounding Boxes](https://github.com/mozdevs/gamedev-js-3d-aabb) AABB based collision detection
 - [Raycast based Collision detection](http://stemkoski.github.io/Three.js/Collision-Detection.html)
 
+## WebAR
+
+- [Bibo.js](https://github.com/sootboot12-hub/bibo.js): Zero-install outdoor 6DoF WebAR game & SDK with a 17 KB no_std Rust/Wasm visual-inertial odometry engine, on-device YOLOv10n detection, and QR-shareable trails ([live demo](https://bibo.run/)) by [@sootboot12-hub](https://github.com/sootboot12-hub) & [@rocket897](https://github.com/rocket897)
+
 # Community
 
 ## Core
