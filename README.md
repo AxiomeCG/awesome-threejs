@@ -127,6 +127,7 @@
 - [Matcap repository](https://github.com/nidorx/matcaps)
 
 ## 3D assets
+- [CLIPER](https://github.com/dhhdhdxhxhx252-alt/cliper): Chrome extension that rips models (meshes, PBR materials, textures) straight out of any live WebGL page into GLB/OBJ/STL/USDZ, with an in-page editor.
 
 - [Poliigon](https://www.poliigon.com/): Assets for 3D artists (Textures, Models, HDRI)
 - [Poly Haven](https://polyhaven.com/): Public CC0 3D Asset Library (Textures, Models, HDRI)
