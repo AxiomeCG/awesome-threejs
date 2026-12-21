@@ -293,6 +293,7 @@
 - [fft-ocean](https://github.com/jbouny/fft-ocean) Fast Fourier Transform ocean rendering for Three.js
 - [skunami.js](https://github.com/skeelogy/skunami.js/) Marvellous project with realistic water interaction
 - [Shallow water](https://vuoriov4.github.io/webgl-water-demo/) Demo project that shows water ripple effect
+- [Birdwatching Simulator](https://github.com/buboware/birdwatch) - Procedural rivers, confluences and waterfalls in a Three.js rainforest by [@buboware](https://github.com/buboware)
 
 ## Collision detection
 
