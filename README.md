@@ -180,6 +180,7 @@
   Apprentice"
   can be used to learn (no commercial usage)
 - [img2threejs](https://github.com/hoainho/img2threejs): Rebuild the object in a reference image as a code-only, procedural, quality-gated Three.js model. Pure-Python stdlib tooling emits diffable TypeScript, no downloaded meshes. by [@hoainho](https://github.com/hoainho)
+- [Seele AI](https://www.seeles.ai/3d-generator): Generate a textured 3D asset from text or a reference image, set a polygon budget and export GLB for use with Three.js.
 - [Spline](https://spline.design/): A promising tool for 3D modeling, collaboratively.
 
 ## Materials
