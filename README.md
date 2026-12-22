@@ -299,6 +299,10 @@
 - [Axis-Aligned Bounding Boxes](https://github.com/mozdevs/gamedev-js-3d-aabb) AABB based collision detection
 - [Raycast based Collision detection](http://stemkoski.github.io/Three.js/Collision-Detection.html)
 
+## Education
+
+- [How Cars Work in 3D](https://ocsaly.com/how-it-works/): Free interactive cutaway lessons on car parts (crank sensor, CAN bus, ABS, turbo and more) that you can rotate and step through, by [@typhoniks](https://github.com/typhoniks)
+
 # Community
 
 ## Core
