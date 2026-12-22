@@ -165,6 +165,7 @@
 
 - [GLTF Report](https://gltf.report): Web app to diagnose, optimize your gltf files. Nice inspector that even support BASIS/KTX2 textures. by [@donmccurdy](https://github.com/donmccurdy)
 - [gltf-transform](https://gltf-transform.dev/): CLI to run on your GLTF file for a lot of different optimizations (welding, pruning, draco compression...). It also enables the conversion of textures into [KTX2](https://github.com/KhronosGroup/KTX-Software) for optimizing textures on the GPU by [@donmccurdy](https://github.com/donmccurdy) 
+- [3D Format Conversion Benchmarks](https://github.com/Jeremyymxiao/3d-format-conversion-benchmarks): Small 3MF and USDZ fixtures for testing ThreeMFLoader and USDLoader, with scripts to check scale, placement and open edges in STLExporter output by [@Jeremyymxiao](https://github.com/Jeremyymxiao)
 
 ## Scene Creation
 
