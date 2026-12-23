@@ -128,6 +128,7 @@
 
 ## 3D assets
 
+- [Horrd](https://horrd.com/models/): CC0 props in GLB format with dimensions, triangle counts and editable Blender sources.
 - [Poliigon](https://www.poliigon.com/): Assets for 3D artists (Textures, Models, HDRI)
 - [Poly Haven](https://polyhaven.com/): Public CC0 3D Asset Library (Textures, Models, HDRI)
 
