@@ -222,6 +222,7 @@
 
 ## Animation
 - [gsap](https://greensock.com/gsap/): A mastodon for animations in CSS and for three.js too, backed up by awesome plugins like ScrollTrigger, Flip,... and mostly framework agnostic.
+- [vithree](https://github.com/dogukanerguner/vithree): Renders three.js scenes to mp4 frame by frame in headless Chrome (deterministic, seekable, parallel), with audio. Includes a toon character kit and a JSON screenplay format for cartoons and ads. MIT. by [@dogukanerguner](https://github.com/dogukanerguner)
 
 ## Controls
 
