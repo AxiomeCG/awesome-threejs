@@ -171,6 +171,7 @@
 - [Polygonjs](https://polygonjs.com): Node-based WebGL design tool, used for procedural geometry, particles, materials
   and animation.
 - [Three-Blender](https://github.com/ppmpreetham/three-blender): Blender based tool, to convert your Blender files directly to threeJS.
+- [open-mograph](https://github.com/Chrixtia/open-mograph): Six agent skills plus an MCP server for generating editable motion graphics and 3D scenes with Three.js, Remotion and HTML Canvas. Install with `npx skills add Chrixtia/open-mograph`. by [@Chrixtia](https://github.com/Chrixtia)
 
 ## 3D modeling
 
