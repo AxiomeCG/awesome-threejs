@@ -287,6 +287,7 @@
 - [mannequin.js](https://boytchev.github.io/mannequin.js/) Library for procedural character generation. Armature included
 
 # Demonstrations
+- [Tug Theory](https://playtugtheory.com/cloth-cutting/): A 2D cutting and airflow demo for a Three.js cloth studio with a 90 Hz solver, by [@jarod1820-glitch](https://github.com/jarod1820-glitch)
 
 ## Water
 
