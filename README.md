@@ -299,6 +299,10 @@
 - [Axis-Aligned Bounding Boxes](https://github.com/mozdevs/gamedev-js-3d-aabb) AABB based collision detection
 - [Raycast based Collision detection](http://stemkoski.github.io/Three.js/Collision-Detection.html)
 
+## Applications
+
+- [PadLab 3D](https://github.com/AO-IO/controller-calibrator): Controller calibration and gamepad tester that drives glTF models of PS5, Xbox and Steam controllers from live Gamepad API and WebHID input, by [@AO-IO](https://github.com/AO-IO)
+
 # Community
 
 ## Core
