@@ -38,6 +38,7 @@
 
 ## Creative Coding
 - [The Nature of Code](https://natureofcode.com/): Amazing book by a very funny author about a bunch of stuff to make experiences more natural based on the Processing language by [@shiffman](https://github.com/shiffman)
+- [Sculta Studio](https://sculta.org/) - Browser pure-Rust WebAssembly 3D CAD & AI 3D modeling studio that exports clean GLB/STL/STEP/3MF assets ready for Three.js scenes.
 
 ## ThreeJS
 
