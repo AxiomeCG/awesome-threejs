@@ -130,6 +130,7 @@
 
 - [Poliigon](https://www.poliigon.com/): Assets for 3D artists (Textures, Models, HDRI)
 - [Poly Haven](https://polyhaven.com/): Public CC0 3D Asset Library (Textures, Models, HDRI)
+- [Free Game Assets](https://github.com/samautogear-commits/free-game-assets): Free low poly GLB models (food, furniture, town, dungeon, space, nature), textures and HDR skies by [@samautogear-commits](https://github.com/samautogear-commits)
 
 ## Textures
 
