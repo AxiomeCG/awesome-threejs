@@ -222,7 +222,7 @@
 
 ## Animation
 - [gsap](https://greensock.com/gsap/): A mastodon for animations in CSS and for three.js too, backed up by awesome plugins like ScrollTrigger, Flip,... and mostly framework agnostic.
-- [Tavlei FX Lab](https://github.com/tavlei/tavlei-fx-lab): Procedural particle effects with seeded playback and an interactive time scrubber for three.js by [@tavlei](https://github.com/tavlei)
+- [Tavlei FX](https://github.com/tavlei/tavlei-fx): Game effects for three.js with a live WebGL arena, replay controls and reusable spell presets by [@tavlei](https://github.com/tavlei)
 
 ## Controls
 
