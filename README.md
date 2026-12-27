@@ -121,6 +121,7 @@
 ## Miscellaneous
 
 - [Three.js Resources](https://threejsresources.com/): Contains a bunch of curated resources (tools, tutorials, libraries, and techniques...) related to Three.js
+- [Live Tracker examples](https://github.com/anton-gor-dev/hopop-examples): three.js content on a printed photo through the phone camera (MIT examples, proprietary tracker).
 
 ## Matcaps
 
