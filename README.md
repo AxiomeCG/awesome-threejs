@@ -293,6 +293,7 @@
 - [fft-ocean](https://github.com/jbouny/fft-ocean) Fast Fourier Transform ocean rendering for Three.js
 - [skunami.js](https://github.com/skeelogy/skunami.js/) Marvellous project with realistic water interaction
 - [Shallow water](https://vuoriov4.github.io/webgl-water-demo/) Demo project that shows water ripple effect
+- [See The Atlas – Hoover Dam](https://seetheatlas.com/hoover-dam/): Interactive 3D hydroelectric water flow, turbine cutaway, and blade cavitation simulation built with Three.js by [@PerrinYong](https://github.com/PerrinYong)
 
 ## Collision detection
 
