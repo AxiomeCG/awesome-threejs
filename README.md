@@ -288,6 +288,10 @@
 
 # Demonstrations
 
+## Interactive scenes
+
+- [ByeEra](https://byeera.com/): A Three.js time capsule with a procedurally built chalice and keepsakes for sealed messages by [@lxoklee-a11y](https://github.com/lxoklee-a11y).
+
 ## Water
 
 - [fft-ocean](https://github.com/jbouny/fft-ocean) Fast Fourier Transform ocean rendering for Three.js
