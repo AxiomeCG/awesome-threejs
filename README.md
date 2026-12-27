@@ -299,6 +299,10 @@
 - [Axis-Aligned Bounding Boxes](https://github.com/mozdevs/gamedev-js-3d-aabb) AABB based collision detection
 - [Raycast based Collision detection](http://stemkoski.github.io/Three.js/Collision-Detection.html)
 
+## Interactive toys
+
+- [Take Care of the Moon](https://github.com/sunorz/toys): A tactile fidget toy in the browser — press, rub and spin the Moon in water, tap for ripples, or switch to a jade wenwan theme; no install, plays online at [kkii.site/moon.html](https://kkii.site/moon.html) by [@sunorz](https://github.com/sunorz)
+
 # Community
 
 ## Core
