@@ -165,6 +165,7 @@
 
 - [GLTF Report](https://gltf.report): Web app to diagnose, optimize your gltf files. Nice inspector that even support BASIS/KTX2 textures. by [@donmccurdy](https://github.com/donmccurdy)
 - [gltf-transform](https://gltf-transform.dev/): CLI to run on your GLTF file for a lot of different optimizations (welding, pruning, draco compression...). It also enables the conversion of textures into [KTX2](https://github.com/KhronosGroup/KTX-Software) for optimizing textures on the GPU by [@donmccurdy](https://github.com/donmccurdy) 
+- [XPRTIX 3D](https://xprtix.com/3d): Browser-based GLB/glTF inspector and optimizer with mesh and texture size breakdowns and compression by [@MoamenSherif81](https://github.com/MoamenSherif81).
 
 ## Scene Creation
 
