@@ -152,6 +152,7 @@
 ### Other
 - [PixelSpirit Elements Deck](https://pixelspiritdeck.com/): This is a tarot deck for learning GLSL shaders. Each PixelSpirit card has a visual element and its GLSL shader code. The cards are ordered from simplest to most complex, building a library of code functions that combine like a book of spells to form an infinite visual language. by [@patriciogv](https://twitter.com/patriciogv)
 	- [PixelSpirit GitHub](https://github.com/patriciogonzalezvivo/PixelSpiritDeck) Library associated with the PixelSpirit Elemens Deck by [@patriciogv](https://twitter.com/patriciogv)
+- [PixelFx Shaders](https://pixelfx.io/shaders/): 108 MIT-licensed procedural WebGL2 & Three.js shaders with live 60 FPS uniform controls, GLSL/Three.js export, and 512–2048 px seamless PNG texture baking
 	
 # Tools
 
