@@ -104,6 +104,7 @@
 
 - [same.energy](https://same.energy/): Visual search engine by keyword or picture (a bit like Pinterest)
 - [Pinterest](https://www.pinterest.fr/): Good source of inspiration
+- [Wilds](https://github.com/nuance-dev/wilds): Shows what your AI agents are doing, as spirits of straw and hair on islands by [@nuance-dev](https://github.com/nuance-dev)
 
 ## Shaders
 
