@@ -298,6 +298,7 @@
 
 - [Axis-Aligned Bounding Boxes](https://github.com/mozdevs/gamedev-js-3d-aabb) AABB based collision detection
 - [Raycast based Collision detection](http://stemkoski.github.io/Three.js/Collision-Detection.html)
+- [Cape Flight](https://github.com/shengtenghou4-star/cape-flight): A Three.js flight game demonstrating point-in-disk checks at five gates and runway contact during landing by [Shengteng Hou](https://github.com/shengtenghou4-star).
 
 # Community
 
