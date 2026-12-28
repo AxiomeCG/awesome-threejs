@@ -274,6 +274,9 @@
 ## Constructive Solid Geometry
 
 - [three-bvh-csg](https://github.com/gkjohnson/three-bvh-csg) by [@gkjohnson](https://github.com/gkjohnson/): A flexible, memory compact, fast and dynamic CSG implementation on top of three-mesh-bvh. (Amazing tool to perform some Boolean operations between meshes like intersection, difference, ...)
+- [Crater](https://github.com/UverseLabs/crater/tree/main/packages/js) by [@YanDevDe](https://github.com/YanDevDe): Fast mesh Booleans, repair and
+  simplification for three.js meshes. Closed models give closed results, ready to 3D print, and Booleans keep UVs and
+  materials. The work runs in a Web Worker.
 
 ## Pathfinding
 
