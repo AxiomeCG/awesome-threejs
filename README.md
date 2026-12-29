@@ -216,6 +216,12 @@
 
 - [vercel](https://vercel.com/): Easy tool to host your projects, and free for a personal/hobbyist type of projects.
 
+## MCP Servers
+
+- [threenative-asset-mcp](https://github.com/ThreeNativeHQ/threenative-asset-mcp): Lets AI clients find, inspect, convert and download game-ready 3D assets, textures, HDRIs, animations and audio by [@jonit-dev](https://github.com/jonit-dev)
+- [threenative-sculpt-mcp](https://github.com/ThreeNativeHQ/threenative-sculpt-mcp): Guides and checks an agent that rebuilds a reference image as procedural Three.js code by [@jonit-dev](https://github.com/jonit-dev)
+- [threenative-reverse-engineer-mcp](https://github.com/ThreeNativeHQ/threenative-reverse-engineer-mcp): Mechanic cards and repository maps from classic 3D games, served to agents by the MCP server of ThreeNative by [@jonit-dev](https://github.com/jonit-dev)
+
 # Libraries
 ## GLSL/HLSL Shaders
 - [lygia](https://github.com/patriciogonzalezvivo/lygia):  a granular and multi-language shader library designed for performance and flexibility by [@patriciogv](https://twitter.com/patriciogv). A cross platform library that will help you iterate on your shaders very easily. Going deep in the code of a specific functionality can also help you learn GLSL/HLSL.
@@ -259,6 +265,11 @@
 - [svelte-cubed](https://github.com/Rich-Harris/svelte-cubed): Declarative ThreeJS for Svelte
   by [@Rich-Harris](https://github.com/Rich-Harris)
 - [threlte-postprocessing](https://github.com/1bye/threlte-postprocessing): A postprocessing wrapper for Threlte by [@1bye](https://github.com/1bye)
+
+### Native and other languages
+
+- [ThreeNative](https://github.com/ThreeNativeHQ/threenative-engine): A game framework for plain Three.js and TypeScript on WebGPU. The same source runs in the browser and natively on desktop and Android, without a WebView by [@jonit-dev](https://github.com/jonit-dev)
+- [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood): An early port of the Three.js r188 API to the [Blood](https://github.com/anomalyco/blood) language, for WebGPU browsers and native Linux by [@jonit-dev](https://github.com/jonit-dev)
 
 ## Physics
 
