@@ -165,6 +165,7 @@
 
 - [GLTF Report](https://gltf.report): Web app to diagnose, optimize your gltf files. Nice inspector that even support BASIS/KTX2 textures. by [@donmccurdy](https://github.com/donmccurdy)
 - [gltf-transform](https://gltf-transform.dev/): CLI to run on your GLTF file for a lot of different optimizations (welding, pruning, draco compression...). It also enables the conversion of textures into [KTX2](https://github.com/KhronosGroup/KTX-Software) for optimizing textures on the GPU by [@donmccurdy](https://github.com/donmccurdy) 
+- [Indie 3D GLB Draco Kit](https://github.com/founden-bot/indie-3d-glb-draco-kit): MIT CLI and Blender 4.x add-on for batch GLB Draco compression, WebP texture resizing, and triangle-budget checks for Three.js, Godot, and Unity.
 
 ## Scene Creation
 
