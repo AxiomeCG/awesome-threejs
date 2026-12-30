@@ -240,7 +240,7 @@
 - [react-spring](https://www.react-spring.dev/): An awesome library about physically accurate animations. Works smoothly also for react-three-fiber using the package [`@react-spring/three`](https://www.react-spring.dev/docs/guides/react-three-fiber)
 - [framer-motion](https://www.framer.com/motion/): A nice animation library for react, and can be used with react-three-fiber too through the [`framer-motion-3d`](https://www.framer.com/motion/three-introduction/) package usage. Very nice for binding animation on entering and leaving the viewport element.
 - [morph-hero](https://github.com/othmarodev/morph-hero): A cinematic portfolio hero component where particles morph between a country flag and a name, with constellation lines and mouse parallax. Single particle system architecture. Live demo at [morph-hero.othmaro.dev](https://morph-hero.othmaro.dev) by [@othmarodev](https://github.com/othmarodev)
-- [mobistage](https://github.com/4xii/mobistage): Open-source 3D iPhone and foldable iPhone Duo real-time preview engine for screenshots, videos, and live web URLs (`matrix3d` iframe overlay), with React wrappers and a framework-agnostic core. Live demo at [4xii.github.io/mobistage](https://4xii.github.io/mobistage/) by [@4xii](https://github.com/4xii)
+- [mobistage](https://github.com/4xii/mobistage): Open-source 3D iPhone and foldable iPhone Duo real-time preview engine for screenshots, videos, and live web URLs (`matrix3d` iframe overlay), with React wrappers and a framework-agnostic core. Live demo ([threejs.org inside iPhone 18 Pro](https://4xii.github.io/mobistage/?model=iphone-18-pro&finish=glacier&url=https%3A%2F%2Fthreejs.org%2F&cam=4.3%2C1.06%2C9.38%2C0%2C-0.18%2C0)) by [@4xii](https://github.com/4xii)
 
 ### Angular
 
