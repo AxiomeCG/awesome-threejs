@@ -130,6 +130,7 @@
 
 - [Poliigon](https://www.poliigon.com/): Assets for 3D artists (Textures, Models, HDRI)
 - [Poly Haven](https://polyhaven.com/): Public CC0 3D Asset Library (Textures, Models, HDRI)
+- [Polyfork](https://polyfork.dev/): Free low poly models and themed kits that import as Three.js modules with color and shape settings, or download as GLB (HD versions are paid) by [@lucas-martinic](https://github.com/lucas-martinic)
 
 ## Textures
 
