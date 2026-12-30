@@ -104,6 +104,7 @@
 
 - [same.energy](https://same.energy/): Visual search engine by keyword or picture (a bit like Pinterest)
 - [Pinterest](https://www.pinterest.fr/): Good source of inspiration
+- [DSH Explore · 3D Worlds](https://dshapp.ai/gallery?channel=worlds): Interactive scenes to study camera movement, lighting and object interaction by [Beacon AI Labs](https://github.com/beacon-ai-labs)
 
 ## Shaders
 
