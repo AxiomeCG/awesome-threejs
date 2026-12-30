@@ -168,6 +168,7 @@
 
 ## Scene Creation
 
+- [Mogup](https://github.com/icons8/mogup): Open source desktop 3D mockup editor built on three.js. Build product scenes with your own AI agent or by hand, export PNG or JPG, by [@icons8](https://github.com/icons8)
 - [Polygonjs](https://polygonjs.com): Node-based WebGL design tool, used for procedural geometry, particles, materials
   and animation.
 - [Three-Blender](https://github.com/ppmpreetham/three-blender): Blender based tool, to convert your Blender files directly to threeJS.
