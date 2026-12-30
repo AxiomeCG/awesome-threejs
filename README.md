@@ -130,6 +130,7 @@
 
 - [Poliigon](https://www.poliigon.com/): Assets for 3D artists (Textures, Models, HDRI)
 - [Poly Haven](https://polyhaven.com/): Public CC0 3D Asset Library (Textures, Models, HDRI)
+- [Tanglement Low Poly City Pack](https://tanglement.ai/free-low-poly-city-pack/?utm_source=awesome-threejs&utm_medium=directory&utm_campaign=visitors-1229): Six free low poly buildings and six street props as .glb with one shared colour texture, for commercial use too.
 
 ## Textures
 
