@@ -299,6 +299,10 @@
 - [Axis-Aligned Bounding Boxes](https://github.com/mozdevs/gamedev-js-3d-aabb) AABB based collision detection
 - [Raycast based Collision detection](http://stemkoski.github.io/Three.js/Collision-Detection.html)
 
+## Games
+
+- [Velmora](https://github.com/emreocell/velmora): An open-world adventure in a browser tab with a painted look computed in shaders, flight, elemental spells and WebRTC duels by [@emreocell](https://github.com/emreocell)
+
 # Community
 
 ## Core
