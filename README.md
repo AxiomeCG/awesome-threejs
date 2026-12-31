@@ -128,6 +128,7 @@
 
 ## 3D assets
 
+- [EveryLandmark](https://github.com/AlbertAZ1992/every-landmark): Open-source library of 42 rights-reviewed low-poly 3D city landmarks (dual-LOD `near.glb` & `far.glb`, metres, Y-up) with editable procedural recipes.
 - [Poliigon](https://www.poliigon.com/): Assets for 3D artists (Textures, Models, HDRI)
 - [Poly Haven](https://polyhaven.com/): Public CC0 3D Asset Library (Textures, Models, HDRI)
 
