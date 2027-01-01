@@ -171,6 +171,7 @@
 - [Polygonjs](https://polygonjs.com): Node-based WebGL design tool, used for procedural geometry, particles, materials
   and animation.
 - [Three-Blender](https://github.com/ppmpreetham/three-blender): Blender based tool, to convert your Blender files directly to threeJS.
+- [Web3D Kit](https://github.com/mkostoev10-hue/web3d-kit): Set up lighting, materials and a camera for a GLB in the browser and export a standalone Three.js viewer by [@mkostoev10-hue](https://github.com/mkostoev10-hue).
 
 ## 3D modeling
 
